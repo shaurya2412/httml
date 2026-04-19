@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Header “Join waitlist”: one bright segment travels the full pill perimeter and loops */
+@keyframes waitlist-edge-loop {
+  to {
+    stroke-dashoffset: -100;
+  }
+}
+
+@layer components {
+  .nav-waitlist-edge {
+    stroke-dasharray: 14 86;
+    stroke-dashoffset: 0;
+    animation: waitlist-edge-loop 2.6s linear infinite;
+  }
+}

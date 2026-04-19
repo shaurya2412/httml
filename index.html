@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimension — Collaboration</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="tailwind.css">
+</head>
+<body class="relative min-h-screen overflow-x-hidden bg-[#050a1f] font-sans text-slate-200 antialiased">
+  <!-- Background glow -->
+  <div class="pointer-events-none fixed inset-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute -left-32 top-0 h-[28rem] w-[28rem] rounded-full bg-blue-600/25 blur-3xl"></div>
+    <div class="absolute left-1/3 top-1/4 h-64 w-64 rounded-full bg-indigo-500/15 blur-3xl"></div>
+    <div class="absolute -right-20 bottom-20 h-[22rem] w-[22rem] rounded-full bg-purple-600/20 blur-3xl"></div>
+    <div class="absolute bottom-0 left-1/2 h-px w-[80%] max-w-4xl -translate-x-1/2 bg-gradient-to-r from-transparent via-blue-500/30 to-transparent"></div>
+  </div>
+
+  <nav class="sticky top-0 z-50 border-b border-white/5 bg-[#050a1f]/80 backdrop-blur-md">
+    <div class="relative bg-blue-950 mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#" class="relative z-10 flex items-center gap-3">
+        <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-gradient-to-tr from-pink-500 to-blue-500 shadow-sm ring-1 ring-white/10">
+          <span class="h-4 w-3 rounded-full bg-white"></span>
+        </span>
+        <span class="text-lg font-semibold tracking-tight text-white">Dimension</span>
+      </a>
+
+      <div class="absolute left-1/2 top-1/2 z-10 hidden -translate-x-1/2 -translate-y-1/2 sm:block">
+        <div class="flex items-center gap-6 rounded-full border border-white/10 bg-slate-900/60 px-5 py-2 text-sm text-sky-300/90 shadow-sm backdrop-blur-sm">
+          <a href="#" class="transition-colors hover:text-sky-200">About</a>
+          <a href="#" class="inline-flex items-center gap-1.5 transition-colors hover:text-sky-200">
+            Careers
+            <span class="rounded-md bg-white/10 px-1.5 py-0.5 text-[10px] font-semibold leading-none text-white">2</span>
+          </a>
+          <a href="#" class="transition-colors hover:text-sky-200">Blog</a>
+          <a href="#" class="transition-colors hover:text-sky-200">Changelog</a>
+        </div>
+      </div>
+
+      <div class="flex flex-1 justify-end sm:flex-none">
+        <span class="relative inline-flex overflow-hidden rounded-full p-px shadow-sm">
+          <span
+            class="pointer-events-none absolute left-1/2 top-1/2 z-0 h-[220%] min-h-[200%] w-[220%] min-w-[200%] -translate-x-1/2 -translate-y-1/2 animate-[spin_2.8s_linear_infinite] bg-[conic-gradient(from_0deg,rgba(255,255,255,0.06),rgba(255,255,255,0.06)_22%,#fff_50%,rgba(255,255,255,0.06)_78%,rgba(255,255,255,0.06))] will-change-transform"
+            aria-hidden="true"
+          ></span>
+          <a
+            href="#waitlist"
+            class="relative z-10 inline-flex min-h-[2.5rem] items-center justify-center rounded-full bg-[#050a1f] px-5 py-2 text-sm font-medium text-sky-200 transition-colors hover:bg-[#0a1229]"
+          >
+            Join waitlist
+          </a>
+        </span>
+      </div>
+    </div>
+
+    <div class="border-t border-white/5 px-4 pb-4 sm:hidden">
+      <div class="flex flex-wrap items-center justify-center gap-3 rounded-full border border-white/10 bg-slate-900/60 px-3 py-2 text-xs text-sky-300/90">
+        <a href="#" class="hover:text-sky-200">About</a>
+        <a href="#" class="inline-flex items-center gap-1 hover:text-sky-200">
+          Careers
+          <span class="rounded bg-white/10 px-1 py-0.5 text-[10px] font-semibold text-white">2</span>
+        </a>
+        <a href="#" class="hover:text-sky-200">Blog</a>
+        <a href="#" class="hover:text-sky-200">Changelog</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="relative z-10">
+    <!-- Hero -->
+    <section class="relative mx-auto max-w-4xl overflow-x-hidden px-6 pb-16 pt-14 text-center md:pt-20">
+      <!-- Concentric filled circles: equal w/h, centers sit below hero (bottom anchor) so arcs rise upward behind copy -->
+      <div class="pointer-events-none absolute inset-0 z-0 overflow-hidden" aria-hidden="true">
+        <!-- outer → inner; shared anchor: bottom center, translate-y-1/2 puts circle center below fold so upper arcs sweep up behind text -->
+        <div class="absolute bottom-0 left-1/2 z-0 h-[min(135vw,58rem)] w-[min(135vw,58rem)] -translate-x-1/2 translate-y-1/2 rounded-full bg-gradient-to-t from-indigo-600/25 via-blue-500/15 to-transparent"></div>
+        <div class="absolute bottom-0 left-1/2 z-[1] h-[min(118vw,50rem)] w-[min(118vw,50rem)] -translate-x-1/2 translate-y-1/2 rounded-full bg-gradient-to-t from-sky-500/22 via-violet-500/12 to-transparent"></div>
+        <div class="absolute bottom-0 left-1/2 z-[2] h-[min(100vw,42rem)] w-[min(100vw,42rem)] -translate-x-1/2 translate-y-1/2 rounded-full bg-gradient-to-t from-cyan-400/18 via-blue-600/10 to-transparent"></div>
+        <div class="absolute bottom-0 left-1/2 z-[3] h-[min(82vw,34rem)] w-[min(82vw,34rem)] -translate-x-1/2 translate-y-1/2 rounded-full bg-gradient-to-t from-sky-400/15 via-indigo-500/8 to-transparent"></div>
+        <div class="absolute bottom-0 left-1/2 z-[4] h-[min(64vw,26rem)] w-[min(64vw,26rem)] -translate-x-1/2 translate-y-1/2 rounded-full bg-gradient-to-t from-blue-300/12 via-purple-500/6 to-transparent"></div>
+      </div>
+
+      <div class="relative z-10">
+        <div class="mb-8 inline-flex items-center rounded-full border border-sky-400/35 bg-blue-950/40 px-4 py-1.5 text-sm font-medium text-sky-300 backdrop-blur-sm">
+          Announcing our $1.4M Fundraise
+        </div>
+        <h1 class="mx-auto max-w-3xl bg-gradient-to-r from-sky-200 via-sky-100 to-fuchsia-200 bg-clip-text text-balance text-4xl font-bold leading-tight tracking-tight text-transparent md:text-5xl lg:text-6xl">
+          Dimension is the new standard for collaboration
+        </h1>
+        <p class="mx-auto mt-6 max-w-xl text-lg text-sky-200/80 md:text-xl">
+          Chat, code, cloud, deployments, and more.
+        </p>
+
+        <form id="waitlist" class="mx-auto mt-10 flex max-w-lg flex-col gap-3 sm:flex-row sm:items-stretch" action="#" method="post">
+          <label for="email" class="sr-only">Email address</label>
+          <input
+            id="email"
+            name="email"
+            type="email"
+            autocomplete="email"
+            placeholder="Email address..."
+            class="min-h-12 flex-1 rounded-xl border border-slate-600/50 bg-slate-950/80 px-4 text-sm text-white placeholder:text-slate-500 outline-none ring-0 transition focus:border-blue-500/60 focus:ring-2 focus:ring-blue-500/25"
+          />
+          <button
+            type="submit"
+            class="min-h-12 shrink-0 rounded-xl bg-gradient-to-r from-rose-50 via-white to-indigo-100 px-8 text-sm font-semibold text-fuchsia-700 shadow-lg shadow-fuchsia-900/20 transition hover:from-rose-100 hover:via-white hover:to-indigo-50"
+          >
+            Join waitlist
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Dashboard preview -->
+    <section class="mx-auto max-w-6xl px-6 pb-32">
+      <div class="rounded-2xl border border-white/10 bg-slate-950/50 p-3 shadow-2xl shadow-black/50 backdrop-blur-xl md:p-4">
+        <div class="flex min-h-[22rem] flex-col overflow-hidden rounded-xl border border-white/5 bg-[#0a1028]/90 md:min-h-[26rem] md:flex-row">
+          <!-- Sidebar -->
+          <aside class="flex w-full shrink-0 flex-col border-b border-white/5 bg-slate-950/50 p-4 md:w-52 md:border-b-0 md:border-r">
+            <div class="mb-6 flex items-center gap-2">
+              <span class="flex h-7 w-7 items-center justify-center rounded-md bg-gradient-to-tr from-pink-500 to-blue-500">
+                <span class="h-2.5 w-2 rounded-full bg-white"></span>
+              </span>
+              <span class="text-sm font-semibold text-white">Dimension</span>
+            </div>
+            <p class="mb-2 text-[10px] font-semibold uppercase tracking-wider text-slate-500">Workspace</p>
+            <div class="space-y-1 text-sm">
+              <div class="rounded-lg bg-blue-500/15 px-2 py-1.5 font-medium text-sky-200">Chat</div>
+              <div class="px-2 py-1 text-slate-400">Team</div>
+            </div>
+          </aside>
+
+          <!-- Chat -->
+          <div class="flex min-h-0 flex-1 flex-col border-b border-white/5 md:border-b-0 md:border-r">
+            <div class="flex items-center justify-between border-b border-white/5 px-4 py-3">
+              <span class="text-sm font-semibold text-white">Core Team</span>
+              <span class="text-xs text-slate-500">Today</span>
+            </div>
+            <div class="flex-1 space-y-4 overflow-y-auto p-4">
+              <article class="max-w-xl rounded-xl rounded-tl-sm border border-white/5 bg-slate-900/50 p-4">
+                <div class="mb-2 flex items-baseline gap-2">
+                  <span class="text-sm font-semibold text-sky-300">Tejas</span>
+                  <span class="text-xs text-slate-500">1:14 PM</span>
+                </div>
+                <p class="text-sm leading-relaxed text-slate-300">
+                  Hey Ari! I wanted to check in with you on the next release and bug list. Do you think we'll be on track to share the latest with the team on Friday?
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Members -->
+          <aside class="w-full shrink-0 p-4 md:w-48">
+            <p class="mb-3 text-xs font-semibold uppercase tracking-wide text-slate-500">Members — 3</p>
+            <div class="flex flex-wrap gap-2">
+              <div class="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-emerald-400 to-cyan-600 text-xs font-bold text-white ring-2 ring-[#0a1028]">A</div>
+              <div class="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-500 text-xs font-bold text-white ring-2 ring-[#0a1028]">T</div>
+              <div class="flex h-9 w-9 items-center justify-center rounded-full bg-gradient-to-br from-amber-400 to-orange-500 text-xs font-bold text-slate-900 ring-2 ring-[#0a1028]">R</div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features: Build software faster -->
+    <section class="relative z-10 border-t border-white/5 bg-[#08080c] py-20 md:py-28">
+      <div class="mx-auto max-w-6xl px-6">
+        <header class="mb-16 text-center md:mb-20">
+          <div class="mb-6 flex justify-center">
+            <span class="flex h-12 w-12 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 via-indigo-600 to-red-500 shadow-lg ring-1 ring-white/10">
+              <svg class="h-6 w-6 text-white" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M7 2v11h3v9l7-12h-4l4-8H7z" />
+              </svg>
+            </span>
+          </div>
+          <h2 class="text-balance text-3xl font-bold tracking-tight md:text-4xl lg:text-5xl">
+            <span class="text-white">Build software </span>
+            <span class="bg-gradient-to-r from-orange-400 via-rose-400 to-orange-300 bg-clip-text text-transparent">faster, together.</span>
+          </h2>
+        </header>
+
+        <div class="grid gap-14 lg:grid-cols-2 lg:gap-16">
+          <!-- Collaborate -->
+          <div class="flex flex-col">
+            <div class="mb-5 flex gap-3">
+              <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-sky-400">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 12.75v-1.5a7.5 7.5 0 10-15 0v1.5m15 0a2.25 2.25 0 01-2.25 2.25h-1.5m3.75-2.25v-2.25a9 9 0 00-18 0v2.25m18 0a2.25 2.25 0 01-2.25 2.25h-1.5m-13.5 0a2.25 2.25 0 01-2.25-2.25m0 0v-2.25a9 9 0 0118 0v2.25" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-semibold text-sky-400">Collaborate on everything.</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-500">
+                  From deployments to tasks, work with your team every step of the way.
+                </p>
+              </div>
+            </div>
+
+            <div class="relative mt-2 min-h-[220px] overflow-hidden rounded-xl border border-white/10 bg-[#0d1117] shadow-2xl">
+              <pre class="overflow-x-auto p-4 pb-16 text-left font-mono text-[10px] leading-relaxed text-slate-300 sm:text-[11px]"><code><span class="text-purple-400">const</span> <span class="text-sky-300">deploy</span> = <span class="text-amber-300">async</span> () =&gt; {
+  <span class="text-purple-400">let</span> <span class="text-emerald-300">tasks</span> = <span class="text-purple-400">await</span> <span class="text-sky-300">fetchTasks</span>();
+  <span class="text-purple-400">for</span> (<span class="text-purple-400">let</span> <span class="text-sky-300">t</span> <span class="text-purple-400">of</span> tasks) {
+    <span class="text-sky-300">syncWithTeam</span>(t);
+  }
+};</code></pre>
+              <span class="absolute left-[8%] top-[18%] rounded-md border border-sky-500/30 bg-sky-500/20 px-2 py-0.5 text-[10px] font-medium text-sky-200 shadow-sm">Tejas</span>
+              <span class="absolute left-[42%] top-[38%] rounded-md border border-sky-500/30 bg-sky-500/20 px-2 py-0.5 text-[10px] font-medium text-sky-200 shadow-sm">Necati</span>
+              <span class="absolute right-[12%] top-[52%] rounded-md border border-sky-500/30 bg-sky-500/20 px-2 py-0.5 text-[10px] font-medium text-sky-200 shadow-sm">Ogus</span>
+            </div>
+          </div>
+
+          <!-- Tools / integrations -->
+          <div class="flex flex-col">
+            <div class="mb-5 flex gap-3">
+              <span class="mt-0.5 flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-sky-500/15 text-sky-400">
+                <svg class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M21 7.5l-9-5.25L3 7.5m18 0l-9 5.25m9-5.25v9l-9 5.25M3 7.5v9l9 5.25m0-9v9" />
+                </svg>
+              </span>
+              <div>
+                <h3 class="text-lg font-semibold text-sky-400">Crafted for your favorite tools</h3>
+                <p class="mt-2 text-sm leading-relaxed text-slate-500">
+                  Connect your tools… we&apos;ll handle the rest. Many integrations with more to come.
+                </p>
+              </div>
+            </div>
+
+            <div class="relative mx-auto mt-2 flex aspect-square w-full max-w-md items-center justify-center">
+              <div class="pointer-events-none absolute inset-0 flex items-center justify-center" aria-hidden="true">
+                <div class="absolute h-[92%] w-[92%] rounded-full border border-white/[0.06]"></div>
+                <div class="absolute h-[72%] w-[72%] rounded-full border border-white/[0.08]"></div>
+                <div class="absolute h-[52%] w-[52%] rounded-full border border-white/[0.1]"></div>
+              </div>
+              <div class="relative z-10 h-28 w-14 rounded-full bg-gradient-to-b from-pink-500 via-blue-500 to-amber-400 shadow-[0_0_40px_rgba(59,130,246,0.45)] ring-2 ring-white/20"></div>
+              <span class="absolute left-[8%] top-[22%] flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-white/10 text-xs font-bold text-white shadow-lg backdrop-blur-sm">G</span>
+              <span class="absolute right-[10%] top-[28%] flex h-10 w-10 items-center justify-center rounded-full border border-white/10 bg-[#4A154B] text-xs font-bold text-white shadow-lg">#</span>
+              <span class="absolute bottom-[24%] left-[12%] flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-white/10 text-white shadow-lg backdrop-blur-sm">
+                <svg class="h-4 w-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+              </span>
+              <span class="absolute bottom-[20%] right-[14%] flex h-9 w-9 items-center justify-center rounded-full border border-white/10 bg-sky-500/30 text-white shadow-lg backdrop-blur-sm">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+              </span>
+              <span class="absolute left-[46%] top-[6%] h-2 w-2 rounded-full bg-white/40"></span>
+              <span class="absolute right-[20%] bottom-[12%] h-2 w-2 rounded-full bg-white/30"></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site footer -->
+  <footer class="relative z-10 border-t border-white/5 bg-[#020204] pb-40 pt-16 md:pb-36">
+    <div class="pointer-events-none absolute inset-x-0 bottom-0 h-48 bg-[radial-gradient(ellipse_at_bottom,_rgba(59,130,246,0.12)_0%,_transparent_65%)]" aria-hidden="true"></div>
+    <div class="relative mx-auto max-w-6xl px-6">
+      <div class="flex flex-col gap-12 md:flex-row md:items-start md:justify-between">
+        <a href="#" class="flex shrink-0 items-center gap-3">
+          <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-gradient-to-b from-pink-500 to-orange-500 shadow-sm ring-1 ring-white/10">
+            <span class="h-3 w-2.5 rounded-full bg-white/95"></span>
+          </span>
+          <span class="text-lg font-medium text-white">Dimension</span>
+        </a>
+
+        <div class="grid grid-cols-2 gap-10 sm:grid-cols-3 sm:gap-16">
+          <div>
+            <p class="mb-4 text-sm font-semibold text-white">Product</p>
+            <ul class="space-y-3 text-sm text-slate-500">
+              <li><a href="#" class="transition-colors hover:text-slate-300">Changelog</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">Documentation</a></li>
+            </ul>
+          </div>
+          <div>
+            <p class="mb-4 text-sm font-semibold text-white">Company</p>
+            <ul class="space-y-3 text-sm text-slate-500">
+              <li><a href="#" class="transition-colors hover:text-slate-300">About</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">Careers</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">Blog</a></li>
+            </ul>
+          </div>
+          <div class="col-span-2 sm:col-span-1">
+            <p class="mb-4 text-sm font-semibold text-white">Contact</p>
+            <ul class="space-y-3 text-sm text-slate-500">
+              <li><a href="#" class="transition-colors hover:text-slate-300">Discord</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">Twitter</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">GitHub</a></li>
+              <li><a href="#" class="transition-colors hover:text-slate-300">Email</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="mt-14 flex flex-col gap-4 border-t border-white/10 pt-8 text-sm text-slate-500 md:flex-row md:items-center md:justify-between">
+        <p>Copyright © 2023 Software Inc. All rights reserved.</p>
+        <div class="flex flex-wrap gap-x-10 gap-y-2">
+          <a href="#" class="transition-colors hover:text-slate-400">Privacy policy</a>
+          <a href="#" class="transition-colors hover:text-slate-400">Terms of service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cookie notice (prototype-style) -->
+  <div class="fixed bottom-0 left-0 right-0 z-40 border-t border-blue-500/20 bg-[#0a1430]/95 px-4 py-4 backdrop-blur-md md:px-8">
+    <div class="mx-auto flex max-w-6xl flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+      <p class="text-sm text-slate-300">
+        We use cookies to improve your experience. By continuing, you agree to our cookie policy.
+      </p>
+      <div class="flex w-full shrink-0 gap-3 sm:w-auto">
+        <button type="button" class="flex-1 rounded-lg border border-slate-500/60 px-4 py-2 text-sm font-medium text-slate-200 transition hover:bg-white/5 sm:flex-none">
+          Do not allow cookies
+        </button>
+        <button type="button" class="flex-1 rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition hover:bg-blue-500 sm:flex-none">
+          Allow all cookies
+        </button>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
